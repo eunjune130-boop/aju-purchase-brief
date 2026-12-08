@@ -1,15 +1,15 @@
 {
-  "generated_at_kst": "2026-12-07 15:01",
+  "generated_at_kst": "2026-12-08 18:42",
   "status": "AJU 구매 브리핑 데이터 수집 완료",
   "market_data": {
     "fx": {
-      "current_rate": "1,313.67원",
-      "previous_rate": "1,316.39원",
-      "change": "2.72원",
-      "direction": "down",
-      "current_date": "2026-12-07",
-      "current_time": "15:01",
-      "previous_date": "2026-12-04",
+      "current_rate": "1,320.54원",
+      "previous_rate": "1,315.91원",
+      "change": "4.63원",
+      "direction": "up",
+      "current_date": "2026-12-08",
+      "current_time": "18:42",
+      "previous_date": "2026-12-07",
       "status": "확인 완료",
       "data_type": "장중 환율",
       "source": "Yahoo Finance",
@@ -19,13 +19,13 @@
     "indicators": {
       "brent": {
         "name": "Brent",
-        "current_value": "$92.93",
-        "previous_value": "$91.63",
-        "change": "1.42%",
-        "change_value": "1.30",
+        "current_value": "$90.03",
+        "previous_value": "$89.89",
+        "change": "0.16%",
+        "change_value": "0.14",
         "direction": "up",
-        "current_date": "2026-12-07",
-        "previous_date": "2026-12-04",
+        "current_date": "2026-12-08",
+        "previous_date": "2026-12-07",
         "unit": "USD/bbl",
         "status": "확인 완료",
         "source": "Yahoo Finance",
@@ -35,12 +35,12 @@
       "coal": {
         "name": "Newcastle Coal Futures",
         "contract": "NCFZ2026",
-        "current_value": "156.95",
-        "previous_value": "156.85",
-        "change": "0.06%",
-        "change_value": "0.10",
+        "current_value": "159.00",
+        "previous_value": "156.20",
+        "change": "1.79%",
+        "change_value": "2.80",
         "direction": "up",
-        "current_date": "2026-12-07",
+        "current_date": "2026-12-08",
         "expiry_date": "2026-12-24",
         "unit": "USD/t",
         "status": "확인 완료",
@@ -50,12 +50,12 @@
       },
       "bdi": {
         "name": "Baltic Dry Index",
-        "current_value": "3,229",
-        "previous_value": "3,140",
-        "change": "2.83%",
-        "change_points": "89",
-        "direction": "up",
-        "current_date": "2026-12-03",
+        "current_value": "3,295",
+        "previous_value": "3,298",
+        "change": "0.09%",
+        "change_points": "3",
+        "direction": "down",
+        "current_date": "2026-12-07",
         "status": "확인 완료",
         "source": "HandyBulk / Baltic Exchange",
         "source_url": "https://www.handybulk.com/baltic-dry-index/",
@@ -66,234 +66,52 @@
   "news": {
     "cement_slag": {
       "name": "시멘트·슬래그",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "건축자재: 모래와 시멘트 가격은 안정세를 유지하고 있으며, 10mm 철근 가격은 지속적으로 상승하고 있습니다. - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanpTWFdSbHhfRDZCM0d3LUk3bkk5RldjT2FCSnNLMFlCTUQ5UGRES1JXNkFkcmRRYlpoRnZudEtra3FxX2ZkOWVpb0JEZDJhdUdHQXAwNWRjQ010MXhZa3RXOW40LWlhMnM2SjBXLVhraDhmczVPTndKdUU4cGJyUDFKRVdkUlhrVG10SEpOSm50VUUwQWc?oc=5",
-          "published": "Sun, 06 Dec 2026 10:54:56 GMT",
-          "source": "Vietnam.vn",
-          "relevance_score": 10
-        },
-        {
-          "title": "성신양회, 626억 설비 투자 결실…시멘트 생산 에너지 15% 줄였다 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TcEl1a3ZvbFU0cFBhWUFsMTJpcldESExkSEZyYTNYQTdhZC1fUXUwaW5tX3FVaGcyTXFXZno3X2hBY2d4b296S2hzb0NkZ0JfTkN2SXJnNUZlZw?oc=5",
-          "published": "Mon, 07 Dec 2026 01:03:08 GMT",
-          "source": "한국경제",
-          "relevance_score": 10
-        },
-        {
-          "title": "北 \"순천시멘트·남천광산 설비 개조, 보수 작업 진행\" - SPN 서울평양뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WaVFaWVAxWjk3dVMyWE9GZ184RTFyNERyRVlvZVdlYzRiYzdNZUt4UGF4QzhCLVVBQTFMQlBuNHNzYTFTRE15NXRiYmRMaVNLdTg4VmliZ2dDSE5WNWg4RGQzVThsZkgwcW1N?oc=5",
-          "published": "Sat, 05 Dec 2026 21:49:00 GMT",
-          "source": "SPN 서울평양뉴스",
-          "relevance_score": 8
-        },
-        {
-          "title": "건설연, 레미콘 세척수에 탄소 저장·재활용 시험 생산 성공 - 고양신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZjMydEE1RHpiWk1kdmE2Qm5CMFU0b0tWMTJSQ2JIYW5qRTc2ZkJBb1h6SU9KdlczTGxQWmdzSUlvVjFvdGlxRFN0bkNiNmpzSjJWdVdzZzdydE5Jei05ZWxFV1JPUE1jVVE?oc=5",
-          "published": "Sun, 06 Dec 2026 10:39:50 GMT",
-          "source": "고양신문",
-          "relevance_score": 6
-        }
-      ],
-      "raw_count": 36,
-      "selected_count": 4
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     },
     "energy": {
       "name": "유연탄·에너지",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "국제유가, 美 고용 감소에 이틀째 하락…브렌트유 91달러대 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdC1qbktyQkhFa09FOE1zU3RuZVlQX3JyQTIzZ19RUWhSSzBzMmdYNDVQTXJ5dUJlaFFuUlFBNkM4NkJjMmN4OF9vWWxNUGh5YVJSVl9YREJXVmFzQTU1UnRqVzlDeGJHVFJxelVncEpZS2FESDViQ3lYN2pHVk5aTzdJZmE?oc=5",
-          "published": "Sat, 05 Dec 2026 18:00:00 GMT",
-          "source": "글로벌이코노믹",
-          "relevance_score": 15
-        },
-        {
-          "title": "석유 최고가격제 내년 연장 가닥..국제유가 내려도 공급가 그대로 - 한국정경신문",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9acDg2ZWViaGFqY2JHa3h6Qmk2bzRUaDFMeW1FN3FJX3MtdEFLUHVFZ0tkNjlMV0NtdURmcVRjLU9KYlczR3JNZXVvUmtYUUVCZHc?oc=5",
-          "published": "Sun, 06 Dec 2026 22:51:53 GMT",
-          "source": "한국정경신문",
-          "relevance_score": 12
-        },
-        {
-          "title": "국제유가 내리는데…해 넘기는 최고가격제 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40RGlVWG1KYlQxSTE4YndzTmI2NlNtV2FXZWF3VjUtY1YwYUJraS15QWFMb1lxWWdxbTRReG50cTNpRUp1TGtRMjFmNGg0bGZJRldwNmhsMUdTUUFEVlZLZ2xUNmMtRDZUUlBGTzV1eEpXUQ?oc=5",
-          "published": "Sun, 06 Dec 2026 09:26:00 GMT",
-          "source": "한겨레",
-          "relevance_score": 12
-        },
-        {
-          "title": "휘발유·경유 가격 29주째 하락…국제유가는 상승세 - 전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WbUlCeUoxZGVlSFh4Tkg2MnNnYi1xT3N5WGE2TUVoNUMyMTVaQjhiWTctZ1VoWjNsbzdLYUktNFY4c29TRkZHX0FDOElmdGtfdmcwU1BCSE4yM3h5Tk56SkVGUEE2Wkd2NnFhekF4cw?oc=5",
-          "published": "Sat, 05 Dec 2026 15:00:00 GMT",
-          "source": "전남일보|진일보",
-          "relevance_score": 12
-        },
-        {
-          "title": "석유수요 둔화 우려 등에 12월4일 국제유가 하락 - 에너지신문",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tQ1g4dDFMV3B3RHc4TTZaVFFRN0pMU2RTMDRmNkphYTRJNUh0S0RZVEgxTDF1RXM3eHZNVWxteGJ1Mmh2TTJsd05URlJCTnNBY2tNSXB3d09qcFMyN0ZEY2ZaLWRGeTJBZE1aanJxVHotdw?oc=5",
-          "published": "Sat, 05 Dec 2026 11:11:52 GMT",
-          "source": "에너지신문",
-          "relevance_score": 12
-        }
-      ],
-      "raw_count": 62,
-      "selected_count": 5
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     },
     "aggregate": {
       "name": "골재·모래",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "[단독·기획] 예견된 ‘2배 초과 채취’ 참사… 울진 골재행정 유착·묵인 의혹 어디까지 - 경북투데이",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPb3BRUnVWUnZpSkI5OWFpWldUandCNGk0Q1VzekpCaUtZYXM5NnprMDRDcTNraWE3cG5STkduanRjcHQxbWFSdVB0S1FSLXN0MDJmOS1aWmhCWDQ?oc=5",
-          "published": "Sun, 06 Dec 2026 03:06:02 GMT",
-          "source": "경북투데이",
-          "relevance_score": 10
-        }
-      ],
-      "raw_count": 28,
-      "selected_count": 1
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     },
     "steel_phc": {
       "name": "철강·PHC",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "[12-1 주간 중국시황] 재고 감소에 철강가격 소폭 반등 - 스틸데일리",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wUDlQMGpFN2t3NUFjVTJzanA2bV85dE01dWNpQ3ZlVjBEeU0wcldxTkdRS0ZRZ2ZOblNNWUFyTXBsdzg4QnprRGEya0JWb3RkT0dOcUI4VjVzVTdtdTNPb2hnUnd5SGEyRHpqd1NRRm9ybnY30gF0QVVfeXFMTjBQOVAwakU3a3c1QWNVMnNqcDZtXzl0TTV1Y2lDdmVWMER5TTByV3FOR1FLRlFnZk5uU01ZQXJNcGx3ODhCemtEYTJrQlZvdGRPR05xQjhWNXNVN211M09vaGdSd3lIYTJEemp3U1FGb3Judjc?oc=5",
-          "published": "Sun, 06 Dec 2026 20:05:42 GMT",
-          "source": "스틸데일리",
-          "relevance_score": 12
-        },
-        {
-          "title": "건축자재: 모래와 시멘트 가격은 안정세를 유지하고 있으며, 10mm 철근 가격은 지속적으로 상승하고 있습니다. - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanpTWFdSbHhfRDZCM0d3LUk3bkk5RldjT2FCSnNLMFlCTUQ5UGRES1JXNkFkcmRRYlpoRnZudEtra3FxX2ZkOWVpb0JEZDJhdUdHQXAwNWRjQ010MXhZa3RXOW40LWlhMnM2SjBXLVhraDhmczVPTndKdUU4cGJyUDFKRVdkUlhrVG10SEpOSm50VUUwQWc?oc=5",
-          "published": "Sun, 06 Dec 2026 10:54:56 GMT",
-          "source": "Vietnam.vn",
-          "relevance_score": 10
-        },
-        {
-          "title": "올해도 재고 감축에 방점...달라진 12월 철근 생산 전략 - 스틸데일리",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZUQzcUdnTG50a2VJaVZJMDJPRFlNT0l6dVJGS0R5X2dNWmZLVzJ2OFN0X2hkcGswT2JjUW10akhrZWxURjFCQU1teWNqYVN5M3lFLVRDU3d1ajJYckN5Nlc0enFNVTk2c3lld3k4RnjSAXRBVV95cUxPRFlBSmpxekVYVV9MMVNNSFN4WjlESXlPR05XbVV4OXk0Tm1SQ1kwYV9LaWtyZXVkUEpDZzYzYXJ4aGpiSDJvV1E0YUJXbGhIMDU0QzRNZFJwcTVzM2RhT1RhMWoySWg4WTJNWUx1dTZVREV2Tg?oc=5",
-          "published": "Sun, 06 Dec 2026 20:00:00 GMT",
-          "source": "스틸데일리",
-          "relevance_score": 9
-        },
-        {
-          "title": "[건설/자재] 호찌민 건설자재 시장, 철근만 '나 홀로 상승'…D10 시장가 8월 대비 톤당 152만 동↑ - 굿모닝베트남미디어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aMC1BT2dULXpRYzZOczE5VE93Z3NVc0d6OHM2SUcwdWYtSE1PNUMzTE1EYnB3T3o4Mk9wWFhJUndUM0dROXY3b280VHVMei11S2lmSFlHY0VNVXN3VWdQMGZaU2xMODh6OGQ5NHEtXzg?oc=5",
-          "published": "Sun, 06 Dec 2026 09:49:10 GMT",
-          "source": "굿모닝베트남미디어",
-          "relevance_score": 8
-        },
-        {
-          "title": "[지금 일본은] 철근 출하 4개월 연속 감소…코일센터 95% 흑자 기록 - 페로타임즈",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jYjNKZnlJdmFEVUpHcHktV0hySUZPQm8wdnN5UkI3ZHNEYTFNNVNvbXV1YkJvLVFwbEd1Wjk5SHpFak15UGpNcV9qWEQ4cEZVXzgzX0YzMnFLWFd2czh2WHhaRThmTzQ0SVBlaw?oc=5",
-          "published": "Sun, 06 Dec 2026 21:44:48 GMT",
-          "source": "페로타임즈",
-          "relevance_score": 8
-        }
-      ],
-      "raw_count": 15,
-      "selected_count": 5
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     },
     "logistics": {
       "name": "물류",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "파나마 가뭄에 내년 美동부행 해상운임 치솟나 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIb0JYaWFpbEJDUnRyb3ZjX2haMkNQVkRFcndkdXhickJncU5EbXlnSWZHY1Y3SVhTeHd1X1hWT0hhejRsZGpWZmxPYUlqQndmMUE?oc=5",
-          "published": "Sun, 06 Dec 2026 08:08:22 GMT",
-          "source": "매일경제",
-          "relevance_score": 10
-        }
-      ],
-      "raw_count": 20,
-      "selected_count": 1
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     },
     "construction": {
       "name": "건설시장",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "발주 속도 못 따르는 착공…공사비에 막힌 신속 공급 [모듈러 주택 확대의 벽 ②] - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04aGdJT0xlNHI2Q0hSWVVvWkFwQ1FkUTdrU3F1UEZRRzN0dzB1SDhlWVE0bk1OU2ZiaTlvNXB2YjU5VGRtVUdfYjFCN2ZhbTZSeXVwdw?oc=5",
-          "published": "Sun, 06 Dec 2026 21:00:00 GMT",
-          "source": "이투데이",
-          "relevance_score": 12
-        },
-        {
-          "title": "인천공항 5단계 확장 검토ㆍ청주공항 민간 활주로 착공 추진 - 대한경제",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwNG5xdkpCR0JwdDBodFdWQmt4c1ViTVctV2xaX2VxYldhSVZSNGdHNVV4UHl6dkpvLTUtdENTMGtaR05ta1N3WXBSeldsSmtZMExtbEVkTW1CSXZ6clVZOFhXSlNMZndKVVFnS3pteUc5d00?oc=5",
-          "published": "Mon, 07 Dec 2026 05:40:46 GMT",
-          "source": "대한경제",
-          "relevance_score": 9
-        },
-        {
-          "title": "진주~사천 국도 우회도로 건설, ‘조기 착공’ 가시화 - 경남신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZWV9DbDdURHNLRkJYVDVYQmVrQ2YyWGpsNUZOUEVhczBOUlp4cVpaem5FWlc4RkY0cTFTY1NFR2c3UUo1dVBBOXpyekc1cmJoZGJYNUd5VVczUQ?oc=5",
-          "published": "Mon, 07 Dec 2026 04:20:37 GMT",
-          "source": "경남신문",
-          "relevance_score": 8
-        },
-        {
-          "title": "하동복합 내년 1월 착공 “AIㆍ드론으로 스마트 건설현장 구현” - 인사이트N파워",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83bDJONjBCcmZPQkFpYmtJWFZBaEJCRF9qQ3RUUHpKV29JR1ZnZmxfSkVnQ0o3RFRaeHdRMGc0X09JWDViVlVNSTEzcmFaMEtBUTVUclkxVENMZ01Xc00xc0ZrQTRRZw?oc=5",
-          "published": "Sun, 06 Dec 2026 12:10:27 GMT",
-          "source": "인사이트N파워",
-          "relevance_score": 8
-        },
-        {
-          "title": "밀양 무안∼부북·부북∼상동 국도 건설, 내년 착공예산 국비 확보 - 경남도민일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56cmhXQ3R1YnVZTGFOMDF3N1lUdUhzc3J3YkNKaklRTGNldHlPemVsQlNhUkZFamhmenBpakk3US14TlplZzYtdHZzdUFVMHlmTmluSEh5anFsZTVScVY1OGRSOFl3dkZMOWc?oc=5",
-          "published": "Sun, 06 Dec 2026 04:39:43 GMT",
-          "source": "경남도민일보",
-          "relevance_score": 8
-        }
-      ],
-      "raw_count": 84,
-      "selected_count": 5
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     },
     "suppliers": {
       "name": "공급사",
-      "freshness": "오늘·어제",
-      "articles": [
-        {
-          "title": "저PBR 기업 재평가 기대 커졌다…KCC·한일시멘트·삼표시멘트 '날개' - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tckhidm95WGtsS0NpR3FQcnJiWGxTd0t6VVREZTQzUTV3OEtiMGlIQzhIdFZlTTk0WkVWaWs3SXNlZDY1ZzVzb01Rd1E5U200ZjJDQVNRdjZtdjlNWk5HVnpEVzBVWElJTjNNY0tqMmZmVTTSAXdBVV95cUxNWnVyQWJxUE5CZkc1bWVacHJwbHl4ZGRHZnBKYlFpdU14bDB2cW5UZU1oRWdjbWhrRDdwQms5NmlSR0xlYUpicGVsU0g3OWxnaVNoMVlvcVpzbUk1ZnV2VTQwbUJZZHdVd21wQ0cwYjNINFJIalNfSQ?oc=5",
-          "published": "Mon, 07 Dec 2026 03:35:52 GMT",
-          "source": "핀포인트뉴스",
-          "relevance_score": 12
-        },
-        {
-          "title": "[포스코 트리플 코어-6] “리튬, 양·음극재는 후발주자…빠르고 기민해야” - 빅데이터뉴스",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmRk03UTdWMzktejUzRk8yQkgyWnU0N2J1bGFIc0IzWGJpbm9IRzNxM0NjaG9PVVZSLW10c1ctZWdDV1F1ZFViTFMzaE1BbEpKdi0ydUVhYmJfQzlWUTFpVlh1WU9Temp1T0hFZnVwcEc4bm54d202blhYMA?oc=5",
-          "published": "Sun, 06 Dec 2026 07:20:00 GMT",
-          "source": "빅데이터뉴스",
-          "relevance_score": 8
-        },
-        {
-          "title": "[12-1 주간 중국시황] 재고 감소에 철강가격 소폭 반등 - 스틸데일리",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Hb0tYamgzdm5yOHFybWR4Xzk5X2RFX3VZMDY0N0piMS1VWDlrUzVzeFBsaXY2UGdvLWh5anhad2F0NXVnWTVVNmc5TmtWYVVXV2VrOUlzOGxab1Zaamh3MFlHVXlEaVBadVozNGNvdkbSAXRBVV95cUxOMFA5UDBqRTdrdzVBY1Uyc2pwNm1fOXRNNXVjaUN2ZVYwRHlNMHJXcU5HUUtGUWdmTm5TTVlBck1wbHc4OEJ6a0RhMmtCVm90ZE9HTnFCOFY1c1U3bXUzT29oZ1J3eUhhMkR6andTUUZvcm52Nw?oc=5",
-          "published": "Sun, 06 Dec 2026 20:00:00 GMT",
-          "source": "스틸데일리",
-          "relevance_score": 7
-        },
-        {
-          "title": "국산 열연 생산 4년 만에 최저…내수 판매도 5개월 연속 감소 - 철강금속신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80eUpxS1k5WnZiOGtYYTJGSzlzZG14S21oSEZhM2Z5c3VFVFl0cThYT0xkQkVvTUphSlFja0dJbDZZUDRGZ1dEejhQRmJrb1pOczc0VlppUVJEM0VBNkE3VXFmYnZHVTdGTVE?oc=5",
-          "published": "Sun, 06 Dec 2026 20:30:00 GMT",
-          "source": "철강금속신문",
-          "relevance_score": 6
-        }
-      ],
-      "raw_count": 12,
-      "selected_count": 4
+      "freshness": "특이사항 없음",
+      "articles": [],
+      "raw_count": 0,
+      "selected_count": 0
     }
   }
 }
