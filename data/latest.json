@@ -1,15 +1,15 @@
 {
-  "generated_at_kst": "2026-12-08 18:42",
+  "generated_at_kst": "2026-12-09 18:28",
   "status": "AJU 구매 브리핑 데이터 수집 완료",
   "market_data": {
     "fx": {
-      "current_rate": "1,320.54원",
-      "previous_rate": "1,315.91원",
-      "change": "4.63원",
+      "current_rate": "1,320.12원",
+      "previous_rate": "1,311.71원",
+      "change": "8.41원",
       "direction": "up",
-      "current_date": "2026-12-08",
-      "current_time": "18:42",
-      "previous_date": "2026-12-07",
+      "current_date": "2026-12-09",
+      "current_time": "18:28",
+      "previous_date": "2026-12-08",
       "status": "확인 완료",
       "data_type": "장중 환율",
       "source": "Yahoo Finance",
@@ -19,13 +19,13 @@
     "indicators": {
       "brent": {
         "name": "Brent",
-        "current_value": "$90.03",
-        "previous_value": "$89.89",
-        "change": "0.16%",
-        "change_value": "0.14",
+        "current_value": "$90.76",
+        "previous_value": "$90.75",
+        "change": "0.01%",
+        "change_value": "0.01",
         "direction": "up",
-        "current_date": "2026-12-08",
-        "previous_date": "2026-12-07",
+        "current_date": "2026-12-09",
+        "previous_date": "2026-12-08",
         "unit": "USD/bbl",
         "status": "확인 완료",
         "source": "Yahoo Finance",
@@ -35,12 +35,12 @@
       "coal": {
         "name": "Newcastle Coal Futures",
         "contract": "NCFZ2026",
-        "current_value": "159.00",
+        "current_value": "158.05",
         "previous_value": "156.20",
-        "change": "1.79%",
-        "change_value": "2.80",
+        "change": "1.18%",
+        "change_value": "1.85",
         "direction": "up",
-        "current_date": "2026-12-08",
+        "current_date": "2026-12-09",
         "expiry_date": "2026-12-24",
         "unit": "USD/t",
         "status": "확인 완료",
@@ -66,52 +66,290 @@
   "news": {
     "cement_slag": {
       "name": "시멘트·슬래그",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "알자우프 시멘트, 시리아 국부펀드와 합작 시멘트 생산 양해각서 체결 - 뉴스 및 통계 - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzliemtHOUVUYV94YWNYVEFKa25qN3FFbnNxUHdjS3BkRGd5QmE1SFk0UmFPVGpVYkR5MXRjUnRWTEZMM2VaYjlqWmVaaXNXWi1WS2lGTzVpZnpGczdvS2lYdjhweG1DMkthV045eVBRZ1RIa0NlanRDYVJqR0xzRmNWZEVUNHNHaUVZOW5mbFVGWTdyVHlxbDVtYkg3NWx2ekRkajY3QUZCSDhPdVVWVGpybjlGNkMtdTctZHpuMldmRVZGSkN6SkI4NlJyT0k?oc=5",
+          "published": "Mon, 07 Dec 2026 14:02:02 GMT",
+          "source": "IndexBox",
+          "relevance_score": 10
+        },
+        {
+          "title": "삼표시멘트, 에너지 효율혁신 우수기업 선정… 친환경 생산체계 강화 - 비즈트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02ZkRFUko0QmtfUllnMzM4TnJKQW9lLV9VR1hZYkcwVFJHZWd4cGpCdlZ3a1VxRHZLenhzYW9WYWZINjJseU9xX0FnMmtTWWFEVl9namhYVVc1RGJsaktvMVFYTkRsTFhKVmFCZGN0UQ?oc=5",
+          "published": "Tue, 08 Dec 2026 04:36:30 GMT",
+          "source": "비즈트리뷴",
+          "relevance_score": 10
+        },
+        {
+          "title": "한일시멘트, '저탄소 시멘트' 실증 장비 발주…상용화 속도 - www.ebn.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JbzZ5OFhSVDN2MHFTeTByZUJQcGFON3VNdVBTZkpDTTlJbzJRYTQtQ3RtMnNGWndDeFkwUU5za180ZklXeHV6WVM5UzctYzFqT3RGUXlRSEl0ZUppSHphc2xuTmdZVFY5?oc=5",
+          "published": "Wed, 09 Dec 2026 05:40:51 GMT",
+          "source": "www.ebn.co.kr",
+          "relevance_score": 9
+        },
+        {
+          "title": "암손스 그룹, 음베야 시멘트 확장에 1억 4900만 달러 투자 - 뉴스 및 통계 - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUJEcDBTOXUtSlFCaE1DUUhST01UaGp6SzVlMkl4eWJ1VS1pd1RKWjhVbGNmSnROVnJSMmRjQlM5RmlBSS01Y2RYNUxFX0FhcUJWTUV5M3dDclhJNm9JamNFSlVvWE5xVGFEX3VXek5rb2dJUU5DbnJGeUtrUFNKZW1QbWgxQUhLUzdEV2EySU1ZdVVNV19WMW9IWjloaGFzQnlzN1dtWnp3VEE?oc=5",
+          "published": "Mon, 07 Dec 2026 14:11:21 GMT",
+          "source": "IndexBox",
+          "relevance_score": 8
+        },
+        {
+          "title": "쌍용씨앤이, 재고자산 3000억원 넘어…시멘트 5사 중 최다 - CEO스코어데일리",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uRkRsd3FmTlBaV1JnbEpEZWxOVmRMNnAtX2VwWi1JY3ZveUpZWmwwWjQ3bWNHZFhRWnNnSjNkeVB6SlVJMVJ4X2tjZEp2YU9rel9ObXZNYWZqTlFjOWxQZl9zSWRTeGV4?oc=5",
+          "published": "Wed, 09 Dec 2026 08:30:00 GMT",
+          "source": "CEO스코어데일리",
+          "relevance_score": 8
+        }
+      ],
+      "raw_count": 46,
+      "selected_count": 5
     },
     "energy": {
       "name": "유연탄·에너지",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "[분석] 호르무즈 LNG 운반선·유조선 피격…국제유가 반등·천연가스 공급 불안 확대 - 에너지데일리",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TRXd0T2twQ0ZZVG5pWWJWT1FsV2FycDhfYXRGUHR0R1M4TU9FM0RGbFRISkJmR3RiWXJDSDdiTDZtcThKX1BRcVhIV3lheldINlJsQ1ZWTno2T0EwVk8tMTZMQkFzbjFaWUVzMVBkUHc5QQ?oc=5",
+          "published": "Wed, 09 Dec 2026 04:26:40 GMT",
+          "source": "에너지데일리",
+          "relevance_score": 22
+        },
+        {
+          "title": "국제유가, 중동 긴장·中 원유 수입 급증에 ↑⋯브렌트유 90.7달러 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xZk5JZWk5d0IyT2dqY25VWmZqWXh0T0h6TXVzYVBFNDRtZEo5cjlYNGRkZGRTb0ppZzVDcTZHRnpSYkhWYi1hTnhsYkppNEFjamRCVEVIOHM5QQ?oc=5",
+          "published": "Tue, 08 Dec 2026 23:16:00 GMT",
+          "source": "브릿지경제",
+          "relevance_score": 19
+        },
+        {
+          "title": "국제유가, 중동산 원유 공급 차질 우려 등 영향 반등⋯브렌트유 배럴당 90달러대 돌파 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaWd4TGRzdF8zS2VoLTFYNWd5ZDMxRk41VWNreW9ZVWgySHM2RkVtN2xkaVVwMU02UVZzWXhuQy0wbkVmMU5WWUNZdUh0elE1NS1hWmpBZDczeWlTbTlHMQ?oc=5",
+          "published": "Tue, 08 Dec 2026 22:10:55 GMT",
+          "source": "포커스온경제",
+          "relevance_score": 17
+        },
+        {
+          "title": "유럽 천연가스 가격 80유로선 하회…미국산 LNG 유입에도 겨울철 수급 불안 지속 - 에너지데일리",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SbDVFNFZ3SHB1N2psNnBvRi1JQV94a25KSVRtM3d4RVRZTGRrZk1BYnp0OTdCZ3pHS3RlczRTeTYxMG5DT3luMGwtdGxQSUU5UFRuVkJNeHRLbkdPNWhFS2RLUGVtcUVQd0tuaDQyQ05BZw?oc=5",
+          "published": "Tue, 08 Dec 2026 05:42:22 GMT",
+          "source": "에너지데일리",
+          "relevance_score": 17
+        },
+        {
+          "title": "LNG선 피격에도…국제유가 나흘째 하락 이유는 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2txLTVwWUttMFE0M0k0Mk9XNWtsM3pVWFNvUUpobVFzYXFPY3ladE5DUzBQelNtRDNEOTZzZUxHSFpULVlQTk0tR0xKVzBiMnJ6M1R3MzZQdw?oc=5",
+          "published": "Tue, 08 Dec 2026 10:27:05 GMT",
+          "source": "한국경제",
+          "relevance_score": 16
+        }
+      ],
+      "raw_count": 102,
+      "selected_count": 5
     },
     "aggregate": {
       "name": "골재·모래",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "정읍시는 골재가 부족하다면서, 왜 개인 토지의 토석채취는 막고 있나? ! - 아시아통신",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kdEhYa1Q4X1l1N1pBTW5VZFJMNzdHQ3JrU3ptOEg1S2s4RHdlaEFMTEdtN3VyVGx6YzV1OGZJZ1VfMHc3SDJUWXN1c3BLMXpESVhTQmVEbE00d2s?oc=5",
+          "published": "Tue, 08 Dec 2026 11:45:21 GMT",
+          "source": "아시아통신",
+          "relevance_score": 17
+        },
+        {
+          "title": "불법 성토 근절, 적법한 순환골재 사용까지 제한해선 안 돼 - 대한전문건설신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51TENrRU9UWUFTekx5UlF3YU5Jc1RZZl9aMmlNZTdrbkNjaHJ5dEZmVE9fdHdCSkVtUnJLQmZGUFBxVU1scWsxSHJkQ25KX3JhZ05OZ0F0VWNLTVlRZGp4TnJtYkxFTmFq0gFsQVVfeXFMUEkxemFxVENselhZZE1FaWhVOU9WVG1MWXkwa1kwZW5XYVVjc0tzSHNTSkNDNkt0UXlmaVhDa1c1dmE5SDd3LU5ZYXJQdF8zUENyZXN2WlhaQ0xGQ0taRVpaeE52bGEtX3pkWV9q?oc=5",
+          "published": "Tue, 08 Dec 2026 02:13:02 GMT",
+          "source": "대한전문건설신문",
+          "relevance_score": 12
+        },
+        {
+          "title": "바닷모래 채취 줄자, 홍보 나선 옹진군…환경단체 “부적절” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2MG5IaVJDSHhad2hGcUhyMlFmM0pIaTZLMDJQS3R5VTZkUnBpSmlkV01BZEVaOHRwR1N5OFFwQUZxNDNMZ3JYVFJrcFBoNXFtTDhqZWxJbldZTG1yT0RkeTFTYw?oc=5",
+          "published": "Tue, 08 Dec 2026 10:53:00 GMT",
+          "source": "한겨레",
+          "relevance_score": 12
+        },
+        {
+          "title": "바닷모래 채취 감소세…수입 감소에 홍보 나선 지자체도 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2MG5IaVJDSHhad2hGcUhyMlFmM0pIaTZLMDJQS3R5VTZkUnBpSmlkV01BZEVaOHRwR1N5OFFwQUZxNDNMZ3JYVFJrcFBoNXFtTDhqZWxJbldZTG1yT0RkeTFTYw?oc=5",
+          "published": "Tue, 08 Dec 2026 07:48:00 GMT",
+          "source": "한겨레",
+          "relevance_score": 12
+        },
+        {
+          "title": "CDE 설문조사: 골재 생산업체, 물량 감소에도 가격 안정 전망 - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUpkVFNNVThBcHJfSS1FX3h4ZW5jbWRYSTVQeE9yTGdEY0stNlFRSDkxRi1EVU1xMzVza1VvQWlsZVd6NnpyX1UzcGlacHR4NUNELXJYdGNSZUhKaENHNkdCQTI1TjNVZFlOX2VocEVvUFJvb1VaN2NQSWxrYWxGUWtMTWZ0eGkybi1falo0S3VQOThqNjZVeG8wVWRBMjVHWUM2MXFvUkFXejA4cWRFWnJXU08ydw?oc=5",
+          "published": "Mon, 07 Dec 2026 11:01:34 GMT",
+          "source": "IndexBox",
+          "relevance_score": 10
+        }
+      ],
+      "raw_count": 48,
+      "selected_count": 5
     },
     "steel_phc": {
       "name": "철강·PHC",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "12월 둘째 주, 국내 철스크랩價 하락 - 철강금속신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb2d2UVc1UTQ2bHNDR045OUpQdW82OW9vNzluWkhkZV83R1pxWE9XZkJxU2FxMXJvVnM3UGo3VnFmdUR0dWNFeDNrWXNheTY0YWRtOEZud2IwVWU2WXE0dnBKT0xBZUJCenc?oc=5",
+          "published": "Mon, 07 Dec 2026 23:00:00 GMT",
+          "source": "철강금속신문",
+          "relevance_score": 14
+        },
+        {
+          "title": "철강업계, 낮아진 원료값에 숨통…판매량 회복 과제 여전 [비즈360] - 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeXNjVmQyaWdmOUlKaXRrVWV0Zjk5cXpEOWd4UmpMWDBMSkF1M2NVY0ZTTmd0ZnJNQkNzWFJkclljQmRCT2l6aEl0MDAtNW1OTEFGSVJ3?oc=5",
+          "published": "Tue, 08 Dec 2026 06:00:00 GMT",
+          "source": "헤럴드경제",
+          "relevance_score": 10
+        },
+        {
+          "title": "수입 철근 재고, 4주 만에 반등...2만 5,000톤 상회 - 스틸데일리",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UQW5Ja2ZvZXlCaG5XYUN5TWwyYVF0VlNpLUgzbGEyOUpCVXdXdHZ6d0VFa096REo0U3FydXhfa3pBWFRLRzJPSkpQbmRtQ09TSUFJc1VwUkdBbWNUWVFGbFN3UWlwdWdjWTZCcXkweUrSAXRBVV95cUxPek4xRUZpSjhzS01PRkwwSGNDSWlaVmdkYzl1VUU1ZF9vS0tCbFR3dTVwYW5tX0VkX3JTQ21MZ2l6SnROOWdsYWVyQ1VBQ195YkpJSVZ1b2dld1R3d2JIZFF5NzI5LXkyRW9sbzZJdEFPYV90bg?oc=5",
+          "published": "Tue, 08 Dec 2026 20:00:00 GMT",
+          "source": "스틸데일리",
+          "relevance_score": 10
+        },
+        {
+          "title": "[특징주] 철강주, 원재료 가격 하락 등 수익성 개선 기대.. 동반 '강세' - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON05sXzZNSVhyT2ZCRS1sUVFwQ2J5OHR6eXdfUVlndkd2ZlhjTkg1dlMxTWtObm1WVWhmb0NucldOYWVpX1E0QmZmTmxaeGJEUU43WnlQeVVOVkFnMjNPbTNfR1VkblhMUHFKRUh0OTY4YjBweHZCSnlMcnpqU1htS1pRTk0?oc=5",
+          "published": "Tue, 08 Dec 2026 00:58:48 GMT",
+          "source": "글로벌이코노믹",
+          "relevance_score": 10
+        },
+        {
+          "title": "韓 철강, 원료비 내려 숨통 트였다지만 … 中 철강도 쏟아진다 - 뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFJIUzhYT0lKOUx0U1RacUxtZlRJWE5jZThHUjVfajlYRTAzcEh1RHBXaGl0RnFiY1BuQTZnN1YwQVZFOXJQNTNocFBSWXhmQk1kbnBaOGFvU0dTdWIzZFRFOG42Vm1jQldEeHllbUduYXhEQ1YxbGltS3hLenF3T9IBgAFBVV95cUxOdFJIUzhYT0lKOUx0U1RacUxtZlRJWE5jZThHUjVfajlYRTAzcEh1RHBXaGl0RnFiY1BuQTZnN1YwQVZFOXJQNTNocFBSWXhmQk1kbnBaOGFvU0dTdWIzZFRFOG42Vm1jQldEeHllbUduYXhEQ1YxbGltS3hLenF3Tw?oc=5",
+          "published": "Wed, 09 Dec 2026 04:18:09 GMT",
+          "source": "뉴데일리 경제",
+          "relevance_score": 10
+        }
+      ],
+      "raw_count": 75,
+      "selected_count": 5
     },
     "logistics": {
       "name": "물류",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "벌크선 운임 2주 새 14% 상승…팬오션 실적 호조 이어가나 - 뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oekRaWFd0ckszNVZMOUFqRUZMT3NQSEtmY25sdWpGQ2psTmFkNlpjZFFpNGJVeDRPeFVNWWRoUTlaSVAtUkNVMWpIczlsck9ka0w4MHhsVm50V1U?oc=5",
+          "published": "Mon, 07 Dec 2026 22:37:55 GMT",
+          "source": "뉴스투데이",
+          "relevance_score": 10
+        },
+        {
+          "title": "Tufton, 탱커 용선료 95% 인상 및 벌크선 용선료 상향 확정 - 뉴스 및 통계 - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWjdSTTMzTF9QeDRXbnpsS0pwQ1hRSUsyUGs1YXVRT2RiazNScGlWX3E2ZDJ0QjlOM1BhaHZsd2RsTjZiakxQNGRGMUd4NEhMNkpCdGY4OWhGckxjcFZQNnp2ZTdpN3BtZzFyX3hDZERmSFNudjU3eWY4cjEwbVFFRUJBVlRiT0tUYUVoSzRzTUZ3T3FRNmctcWFPMVU?oc=5",
+          "published": "Tue, 08 Dec 2026 11:21:23 GMT",
+          "source": "IndexBox",
+          "relevance_score": 8
+        },
+        {
+          "title": "캐나다 | 추가 관세 피하려다 물류비 폭탄 해상 운임 4년 만에 최고치 - 밴쿠버 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1FaZWxjX1JtUFJ0VGhLOWJCQlB2T1ZOWjkyb0pwUFlsMDd1M3VZVjZodUNPdDYzS0tCd3J4Z2hzYkJralNzeG1WUm9lU1BBYnBiNlpBRUVDcXVBaTBrU0JaVHotNUU0T0xSWnExTWI5a0NDcmxnS0w2em1IeV9iNGd3?oc=5",
+          "published": "Tue, 08 Dec 2026 15:38:21 GMT",
+          "source": "밴쿠버 중앙일보",
+          "relevance_score": 7
+        },
+        {
+          "title": "수에즈 복귀에도 컨테이너 운임 반등…HMM, 내년 1분기 시황 주목 - 해사신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kQXBXdERWSF93Zmd1X2dDa3g5YkFGeVB3RlBWMzdnVU8zMWxvQTN0cFA0RjlGYmx4TEMyX3kxMnNSU0VYanFzSEo0cHh6bDNuVUxxdnJQYk9rNlVHRWJRbzRiWDFfSXl2TVdZ?oc=5",
+          "published": "Tue, 08 Dec 2026 23:22:00 GMT",
+          "source": "해사신문",
+          "relevance_score": 6
+        }
+      ],
+      "raw_count": 54,
+      "selected_count": 4
     },
     "construction": {
       "name": "건설시장",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "대전역 쪽방촌 공공주택, 2028년 착공·2032년 입주 목표 - 중부매일",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Kdk43WVV0UTNhWGVYV3Q3TExWYzRTWTJLVHhVcGxxQzVCLV9OU3NMQUlnVGZUZHZZZDJlMVBKNXJlMHo2V0QyRmxlTy1Ld3FnWW1PcmphQjJOaFJYYzM5NzVHN3dRd1dIS1HSAW5BVV95cUxPWWt2WlBSQUEtTXdQelFHT3dqYUZROExXYlRYNlBjX2ZEdG9VQVVRRzZKaHJDV09wQTVVdHhxTzlUTkNiWVcwdGJDdFA2WE1leUFzNE9TWkpEOUM0SlFqV3prbndUaFFiMUVkSHFmQQ?oc=5",
+          "published": "Wed, 09 Dec 2026 08:31:45 GMT",
+          "source": "중부매일",
+          "relevance_score": 10
+        },
+        {
+          "title": "[기자칼럼]숫자에 갇힌 ‘2029년 주택 착공’, 과천 경마공원 이전의 헛바퀴:시대일보 - 시대일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4dkkycU5fSXVNanFBa0tPci1DbDF1YVAxY05FanBVZ3owMGVsYjdYeUZQOTBXWXdVSGFvNlh0MVIwdUxtbV9temlOR0xLdzlMa0REd2pja3BMTWlwaUh1aTBxUmR1T1XSAWdBVV95cUxQOHZJMnFOX0l1TWpxQWtLT3ItQ2wxdWFQMWNORWpwVWd6MDBlbGI3WHlGUDkwV1l3VUhhbzZYdDFSMHVMbW1fbXppTkdMS3c5TGtERHdqY2twTE1pcGlIdWkwcVJkdU9V?oc=5",
+          "published": "Tue, 08 Dec 2026 13:28:17 GMT",
+          "source": "시대일보",
+          "relevance_score": 10
+        },
+        {
+          "title": "끝없이 밀리던 건설주…주택 착공·AI 데이터센터가 회복 이끌까? - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oTk9ONkFNUjU1dC1YejZNckZRMU1KRFczQkdVbXVvaEc5TVd4dXN5emZ3N0IzOWRxbHZ5WlpDcVFuV1RHWUlUNFl4UE5IUlZjN05EQzF3d0cxclo5Y29TZQ?oc=5",
+          "published": "Tue, 08 Dec 2026 03:34:00 GMT",
+          "source": "아시아경제",
+          "relevance_score": 10
+        },
+        {
+          "title": "대우건설, 역대급 '8조 수주' 관측…신규 착공은 14%대 줄었다 - 블로터",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5XzdBUHNGVDlPMUs4eGVWSmlZel9jNWg0NFVheUN3elZLV0trbUZsSlFfNEt1a1ZKR0VIYWJ3NDQyTkVGT3k1dXZ3RWQzMW14aDlrSjRJMTZSSzd5Wm0yeTBfakdJekVfNlVPUdIBbEFVX3lxTFA5XzdBUHNGVDlPMUs4eGVWSmlZel9jNWg0NFVheUN3elZLV0trbUZsSlFfNEt1a1ZKR0VIYWJ3NDQyTkVGT3k1dXZ3RWQzMW14aDlrSjRJMTZSSzd5Wm0yeTBfakdJekVfNlVPUQ?oc=5",
+          "published": "Wed, 09 Dec 2026 05:46:17 GMT",
+          "source": "블로터",
+          "relevance_score": 8
+        },
+        {
+          "title": "[단독] 구룡마을 미이주 312→78가구…SH, 내년 상반기 착공 목표 유지 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TRmpleXBvUElvR2FuUmR6UVhyYmNSVmU4OUFyUEJSYktwYkpXTDVQQWpHdVhsRXA3WFdKbVdhQmlIdnc0RUliSzdLTnRRWGhNckdTY2g4Y21rSXM?oc=5",
+          "published": "Wed, 09 Dec 2026 02:06:40 GMT",
+          "source": "에너지경제신문",
+          "relevance_score": 8
+        }
+      ],
+      "raw_count": 136,
+      "selected_count": 5
     },
     "suppliers": {
       "name": "공급사",
-      "freshness": "특이사항 없음",
-      "articles": [],
-      "raw_count": 0,
-      "selected_count": 0
+      "freshness": "오늘·어제",
+      "articles": [
+        {
+          "title": "하나증권 \"철강주 실적 기대감과 저평가 매력, 관련주 현대제철 포스코홀딩스\" - 비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xNXdnZmsyRmlwclRzU01MMG14ZTBsbUhJeTFHcnVleGJXaFdMSVVCQzdCYmxBOUpzNU91RFdUMG80ckFLcE5lOUxNSF9zUlZ3di0xS0cxSzVjYTFmbnpZODFvZDNnajl1cVpfYTBHMU11bWM?oc=5",
+          "published": "Tue, 08 Dec 2026 23:53:38 GMT",
+          "source": "비즈니스포스트",
+          "relevance_score": 12
+        },
+        {
+          "title": "[부동산 나들이] 대우건설 '도시정비 수주 역대 최대'·부동산플래닛 '지식산업센터 거래 30%대 감소'·삼표시멘트 'KEEP 30 우수기업 선정' - 뉴스웍스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Q1gweENzNFg3d1B5TWNDcnYwQVRjX0o3aV80aE5POS1ZTi1QU1VTWUFhVlVEZDMzWjVGM2EwV1RWYkkxNUFxaThwNEVrVFhtM2d2UmVCa3ZuODctb2lneDkyVjRSTUhiNm1RTVAzd9IBc0FVX3lxTFAybGlZVXRUaDdjY2RpU19PNTRwQ2RXVW1pcl9nNkJ1REFIclBENHdWanhqcTF4UGdpZWZ4UTJtV3Y1RFE4UlR1QXNOUTI2TTFvd0F3V1c5WW02U1d4Z1lWVk9YZTZveFF4OTdWRm5wSlRtNE0?oc=5",
+          "published": "Tue, 08 Dec 2026 04:05:34 GMT",
+          "source": "뉴스웍스",
+          "relevance_score": 11
+        },
+        {
+          "title": "철강주 일제히 반등…현대제철 12% 오르고 POSCO 8% 상승 - 재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1N0FmNmNmWElJYkV6Z2xuMndSSUVVbzJzWU9FbUJsNnc5b3d5aG0tNE9pcUFLVS1YcUxSbmhhVW9RVXdHamVmdWxCQQ?oc=5",
+          "published": "Tue, 08 Dec 2026 07:12:37 GMT",
+          "source": "재경일보",
+          "relevance_score": 10
+        },
+        {
+          "title": "성신양회, 626억 설비투자 결실…에너지 효율 혁신 인정 - 서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9walNSY2c1RHg2YWhHWFBpTURNTWxCTktlR0ZIa1FvTXFya3F1ZnFWd3FEMklGbXJHS1hOQmJJLWtJVFdNbWxRREdVVHp4cmlhczhF0gFTQVVfeXFMT3BqU1JjZzVEeDZhaEdYUGlNRE1NbEJOS2VHRkhrUW9NcXJrcXVmcVZ3cUQySUZtckdLWE5CYkkta0lUV01tbFFER1VUenhyaWFzOEU?oc=5",
+          "published": "Mon, 07 Dec 2026 21:30:06 GMT",
+          "source": "서울경제",
+          "relevance_score": 8
+        }
+      ],
+      "raw_count": 51,
+      "selected_count": 4
     }
   }
 }
